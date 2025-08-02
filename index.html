@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Our Profile</a></li>
+        <li><a href="#contact">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Hi <span id="username">there</span>, Welcome to Our Company</h1>
+    <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?fit=crop&w=1200&q=80" alt="Company Banner" class="banner">
+  </section>
+
+  <section id="profile">
+    <h2>About the Company</h2>
+    <p>We are a tech-forward company focused on delivering innovative solutions to improve lives through technology. Founded in 2020, we specialize in software development and IT consulting.</p>
+
+    <h2>Vision</h2>
+    <p>To be the leading software company in Southeast Asia by providing exceptional digital solutions.</p>
+
+    <h2>Mission</h2>
+    <ul>
+      <li>Deliver high-quality software tailored to clients' needs.</li>
+      <li>Foster a culture of learning and innovation.</li>
+      <li>Build long-term relationships with clients through trust and results.</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Message Us</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" value="Mega Putri Firdaus" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" value="megaputrifirdaus0@gmail.com" required>
+
+      <label for="phone">Phone:</label>
+      <input type="tel" id="phone" name="phone" value="083834154447" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" required>Lagi rebahan</textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+    <div id="formResult"></div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
